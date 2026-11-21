@@ -48,7 +48,7 @@ It can also be:
 
 The NextXus Federation is a sovereign digital ecosystem built on truth-first architecture. No corporate dependencies. No subscriptions. No tracking. Built to last 200 years.
 
-Learn more: [nextxus.online](https://nextxus.online)
+Learn more: [next-xus.net](https://next-xus.net/)
 
 ---
 
