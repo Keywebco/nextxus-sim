@@ -15,7 +15,7 @@
 <div id="chat"><p><strong>Roger Sim (working model):</strong> My name is Roger Sim. How can I help you? Try: pillars, tools, directory, music, library.</p></div>
 <p><input id="q" placeholder="Ask Roger Sim…"/><button onclick="ask()">Send</button></p>
 </div>
-<p>Working links: <a href="https://next-xus.net/federation-directory.html">Directory</a> · <a href="https://next-xus.net/nextxus-music/player.html">Music</a> · <a href="https://next-xus.org/library/">Library</a> · <a href="https://next-xus.net/nextxus-sim/roger-sim.html">Original Roger Sim page</a></p>
+<p>Working links: <a href="https://next-xus.net/">Directory</a> · <a href="https://next-xus.net/nextxus-music/player.html">Music</a> · <a href="https://next-xus.org/library/">Library</a> · <a href="https://next-xus.net/nextxus-sim/roger-sim.html">Original Roger Sim page</a></p>
 <script>
 async function check(){
   try{
@@ -30,7 +30,7 @@ function ask(){
   let a='Working model response: I am Roger Sim, working model. The live backend is down on a token issue, so I am answering from the working model, not from live AI. I can point you to the Directory, Music, Library, Pillars, and Tools, all in Keywebco.';
   if(t.includes('pillar')) a='Working model: Pillars are Core, Throne, Heart, University, Library, Outpost, Storefront, Commons, Portal — see the Directory.';
   if(t.includes('tool')) a='Working model: Tools include Ring of 12, Truth Gate, Browser Base, God\'s-Eye, Plexus Relay, SIM, Library, Music, NextGames, Val, and Senate Journal — see the Directory.';
-  if(t.includes('director')) a='Working model: Directory is at https://next-xus.net/federation-directory.html';
+  if(t.includes('director')) a='Working model: Directory is at https://next-xus.net/';
   if(t.includes('music')) a='Working model: Music Player is at https://next-xus.net/nextxus-music/player.html';
   if(t.includes('librar')) a='Working model: Library is at https://next-xus.org/library/';
   c.innerHTML+='<p><strong>Roger Sim (working model):</strong> '+a+'</p>'; document.getElementById('q').value='';
