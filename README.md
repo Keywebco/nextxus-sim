@@ -37,7 +37,7 @@ This is not a chatroom. It is a workspace. Everything said here either moves the
 
 This site is deployed via GitHub Pages at:
 
-**https://keywebco.github.io/nextxus-sim/**
+**https://next-xus.net/nextxus-sim/**
 
 It can also be:
 - Embedded via iframe into any NextXus site
